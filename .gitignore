@@ -1,0 +1,12 @@
+target/
+node_modules/
+frontend/dist/
+dist/
+# Frontend build output is generated into Spring's static folder; do not commit it.
+src/main/resources/static/*
+!src/main/resources/static/.gitkeep
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
